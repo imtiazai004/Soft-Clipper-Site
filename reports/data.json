@@ -1,19 +1,29 @@
 {
-  "generated": "2026-12-13",
-  "generated_at": "2026-12-13 18:57 UTC",
+  "generated": "2026-12-14",
+  "generated_at": "2026-12-14 20:26 UTC",
   "sites": [
     {
       "name": "softclipper.pro",
       "origin": "https://softclipper.pro",
       "gsc_property": "sc-domain:softclipper.pro",
-      "failed_agents": [],
+      "failed_agents": [
+        "indexing-health"
+      ],
       "keywords": {
         "date_range": {
-          "start": "2026-11-12",
-          "end": "2026-12-10"
+          "start": "2026-11-13",
+          "end": "2026-12-11"
         },
-        "total_query_page_rows": 44,
+        "total_query_page_rows": 47,
         "striking_distance": [
+          {
+            "query": "soft clipper",
+            "page": "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/",
+            "position": 17.9,
+            "clicks": 0,
+            "impressions": 8,
+            "ctr": 0
+          },
           {
             "query": "what does soft clipper do",
             "page": "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/",
@@ -61,7 +71,7 @@
               "https://softclipper.pro/pricing/",
               "https://softclipper.pro/use-cases/"
             ],
-            "impressions": 186
+            "impressions": 185
           },
           {
             "query": "soft capper",
@@ -70,7 +80,7 @@
               "https://softclipper.pro/download/",
               "https://softclipper.pro/use-cases/podcasters/"
             ],
-            "impressions": 19
+            "impressions": 20
           },
           {
             "query": "soft clip",
@@ -87,34 +97,10 @@
           }
         ]
       },
-      "indexing": {
-        "total_urls_checked": 50,
-        "indexed": 40,
-        "never_crawled": [
-          "https://softclipper.pro/blog/add-text-to-video-in-youtube-editor/",
-          "https://softclipper.pro/blog/how-to-add-captions-to-video/",
-          "https://softclipper.pro/blog/how-to-resize-video-for-tiktok-instagram-youtube/",
-          "https://softclipper.pro/blog/soft-clipper-audio-processing-what-it-is-and-how-to-use-it/",
-          "https://softclipper.pro/blog/soft-clipping-how-smooth-limiting-prevents-harsh-distortion/",
-          "https://softclipper.pro/blog/soft-clipping-in-audio-how-it-works-when-to-use-it-and-best-practices-for-transp/",
-          "https://softclipper.pro/blog/soft-clipping-in-audio-production-how-it-works-and-why-producers-use-it/",
-          "https://softclipper.pro/blog/turn-a-podcast-into-short-video-clips/",
-          "https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/",
-          "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-shapes-sound-in-production-and-synthesis/"
-        ],
-        "crawled_not_indexed": [
-          {
-            "url": "https://softclipper.pro/blog/one-time-pro-license-explained_1/",
-            "reason": "Crawled - currently not indexed"
-          }
-        ],
-        "technical_blockers": [],
-        "check_errors": []
-      },
       "aeo": {
-        "pages_checked": 23,
-        "total_faqs": 141,
-        "snippet_ready": 141,
+        "pages_checked": 0,
+        "total_faqs": 0,
+        "snippet_ready": 0,
         "problems": []
       },
       "geo": {
@@ -151,39 +137,27 @@
           "dead_links": []
         },
         "citability": {
-          "pages_checked": 51,
-          "citable": 41,
+          "pages_checked": 1,
+          "citable": 1,
           "skipped": 0,
-          "needs_work": [
-            {
-              "url": "https://softclipper.pro/help/",
-              "issues": [
-                "answer block very short (19 words)"
-              ]
-            },
-            {
-              "url": "https://softclipper.pro/legal/refund/",
-              "issues": [
-                "answer block very short (11 words)"
-              ]
-            }
-          ],
-          "opportunities": [
-            "https://softclipper.pro/blog/is-there-a-free-ai-video-clipper-with-no-watermark/",
-            "https://softclipper.pro/blog/soft-clipper-audio-processing-what-it-is-and-how-to-use-it/",
-            "https://softclipper.pro/blog/soft-clipping-how-smooth-limiting-prevents-harsh-distortion/",
-            "https://softclipper.pro/blog/soft-clipping-in-audio-how-it-works-when-to-use-it-and-best-practices-for-transp/",
-            "https://softclipper.pro/blog/soft-clipping-in-audio-production-how-it-works-and-why-producers-use-it/",
-            "https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/",
-            "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-shapes-sound-in-production-and-synthesis/",
-            "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/"
-          ]
+          "needs_work": [],
+          "opportunities": []
         }
       },
       "content": {
         "min_impressions": 10,
         "min_position": 20,
-        "topics": []
+        "topics": [
+          {
+            "query": "alternative clipper",
+            "impressions": 10,
+            "clicks": 0,
+            "best_position": 68.3,
+            "currently_shown_pages": [
+              "https://softclipper.pro/compare/klap-alternative/"
+            ]
+          }
+        ]
       },
       "coldstart": {
         "seeds": [
@@ -220,7 +194,165 @@
               "turn long videos into shorts o"
             ],
             "variants": [
+              "cut long video into shorts online free",
+              "how to convert long video into short video",
               "how to convert long video to short video"
+            ]
+          },
+          {
+            "phrase": "turn long videos into shorts ai free",
+            "score": 30,
+            "autocomplete_hits": 7,
+            "best_position": 0,
+            "competitors_covering": 2,
+            "we_cover_it": false,
+            "seen_from": [
+              "turn long videos into shorts",
+              "what is turn long videos into shorts",
+              "why is turn long videos into shorts",
+              "can i turn long videos into shorts",
+              "turn long videos into shorts free"
+            ],
+            "variants": [
+              "turn long videos into shorts free",
+              "turn long videos into shorts ai",
+              "convert long video into shorts online free",
+              "cut long videos into shorts free",
+              "how to turn long videos into shorts",
+              "turn long videos into shorts",
+              "turn long videos into shorts capcut",
+              "how to turn long videos into shorts free",
+              "convert long videos into shorts free",
+              "turn long videos into shorts in a click",
+              "turn long videos into viral shorts free",
+              "convert long video into shorts ai free",
+              "how to turn long videos into shorts capcut",
+              "turn long videos into shorts with ai",
+              "best app to turn long videos into shorts",
+              "how to turn long form videos into shorts",
+              "turn long videos into shorts for free",
+              "turn long videos into viral shorts",
+              "can capcut turn long videos into shorts",
+              "how to turn long videos into viral shorts",
+              "turn long youtube videos into shorts free",
+              "convert long video into shorts for free",
+              "cut long videos into shorts",
+              "ai to turn long videos into shorts",
+              "convert long video into shorts ai",
+              "convert long videos into shorts",
+              "convert long youtube videos to shorts ai",
+              "how do i turn videos into shorts",
+              "how to turn long jeans into shorts",
+              "how to turn long youtube videos into shorts",
+              "turn long videos into youtube shorts",
+              "turn video into shorts online free",
+              "turn video into shorts size",
+              "turn videos into shorts youtube",
+              "turn videos into viral shorts",
+              "how do i turn my videos into shorts",
+              "how to convert long videos into shorts",
+              "transform long videos into shorts for free",
+              "turn videos into viral shorts free",
+              "turn your long videos into shorts",
+              "how do i turn youtube videos into shorts",
+              "how to convert long videos into shorts for free",
+              "turn clips into shorts youtube",
+              "turn full videos into shorts",
+              "turn videos into shorts ai",
+              "websites that turn long videos into shorts",
+              "can i turn my youtube videos into shorts",
+              "how to cut long videos into shorts",
+              "how to turn long videos into viral shorts free",
+              "turn video into shorts capcut",
+              "turn videos into viral shorts free ai",
+              "turn videos into shorts ai free",
+              "turn videos into shorts for free",
+              "turn videos into viral shorts ai",
+              "apps that turn long videos into shorts",
+              "turn a long video into shorts",
+              "turn long form videos into shorts",
+              "turn long form videos into shorts ai",
+              "turn long form youtube videos into shorts",
+              "turn long form videos into shorts ai free",
+              "turn video into shorts format"
+            ]
+          },
+          {
+            "phrase": "add captions to video",
+            "score": 26,
+            "autocomplete_hits": 3,
+            "best_position": 0,
+            "competitors_covering": 4,
+            "we_cover_it": false,
+            "seen_from": [
+              "add captions to video",
+              "add captions to video vs"
+            ],
+            "variants": [
+              "add captions to video free",
+              "add captions to video online free",
+              "add captions to video for free",
+              "why add captions to video",
+              "add captions to video online",
+              "how do i add captions to video",
+              "how to add captions to videos",
+              "why add subtitles to video",
+              "add captions to video for free online",
+              "add captions to video free online",
+              "how do i add text to video for free",
+              "how to add captions to video for free",
+              "add captions to video free ai",
+              "add captions to video online free ai",
+              "add subtitles to video online free",
+              "best ai to add captions to video",
+              "how to add captions to video iphone",
+              "add text to video online",
+              "how do i add text to video",
+              "add subtitles to video for free",
+              "add text to video online free",
+              "can i add text to video",
+              "add subtitles to video online",
+              "add text to video for free",
+              "add captions to video for tiktok",
+              "add captions to video free no watermark",
+              "add captions to video premiere pro",
+              "can i add captions to a video",
+              "how do i add subtitles to video",
+              "how to add captions to an existing video",
+              "how to add captions to videos for free",
+              "add captions to video online free without watermark",
+              "add captions to video software",
+              "add captions to video without watermark",
+              "add text to video for free online",
+              "best app to add captions to video",
+              "how to add captions to video in premiere pro",
+              "add auto captions to video",
+              "add captions to video for free no watermark",
+              "add captions to video for instagram",
+              "add captions to video without watermark free",
+              "best way to add captions to video",
+              "how to add captions to video in capcut",
+              "add captions to video iphone",
+              "best tool to add captions to video",
+              "add captions to video for free without watermark",
+              "best software to add captions to video",
+              "add captions to video free no sign up",
+              "add captions to video free no watermark online",
+              "add captions to video instagram",
+              "best way to add captions to video free",
+              "add captions to video capcut",
+              "add captions to video editor",
+              "add captions to video free reddit",
+              "best app to add captions to video free",
+              "how to add captions to video in davinci resolve",
+              "add captions to video adobe express",
+              "add captions to video free adobe",
+              "add captions to video no watermark free",
+              "best way to add captions to video reddit",
+              "can i add captions to a video in imovie",
+              "best app to add captions to video reddit",
+              "how to add captions to video in adobe express",
+              "add captions to video free app"
             ]
           },
           {
@@ -236,9 +368,15 @@
             ],
             "variants": [
               "ai video clip software",
+              "ai video editor software",
               "ai video cutting and editing",
+              "ai video editor software for pc",
               "ai video cutting editing",
               "free video repair software",
+              "ai video editor software free",
+              "ai cutting video editor",
+              "best ai video editor software",
+              "best ai video editor software for pc",
               "ai video cake cutting",
               "ai video cutting elements",
               "ai video cutting sandwich",
@@ -249,6 +387,89 @@
               "ai video of cutting things",
               "ai video cutting online",
               "ai video of cutting planets"
+            ]
+          },
+          {
+            "phrase": "ai video clipper youtube",
+            "score": 24,
+            "autocomplete_hits": 4,
+            "best_position": 0,
+            "competitors_covering": 4,
+            "we_cover_it": false,
+            "seen_from": [
+              "ai video clipper y"
+            ],
+            "variants": [
+              "ai video clipper and editor",
+              "ai video clipper for shorts",
+              "ai video cutter youtube",
+              "ai viral video clipper",
+              "ai video clipper for tiktok",
+              "ai youtube video clipper free",
+              "ai video clipper editor",
+              "ai video clipper no watermark",
+              "ai video clipper free no watermark",
+              "ai video clipper tiktok",
+              "ai video clipper tool",
+              "ai video cutter for youtube",
+              "ai youtube video cutter online",
+              "ai long video clipper",
+              "ai video clipper from youtube",
+              "free ai viral video clipper",
+              "ai video clipper generator",
+              "media io ai video clipper",
+              "veed io ai video clipper",
+              "ai video clipper free",
+              "free ai video clipper tool",
+              "veed ai video clipper",
+              "ai video clipper free online",
+              "ai video clipper github",
+              "ai video clipper online free",
+              "ai video clipper reddit",
+              "best ai video clipper",
+              "best ai video clipper reddit",
+              "ai video auto clipper",
+              "ai video clipper free github",
+              "ai video clipper online",
+              "best ai video clipper free",
+              "local ai video clipper",
+              "vizard ai video clipper",
+              "ai video clipper",
+              "ai video clipper app",
+              "ai video clipper for free",
+              "ai video clipper free trial",
+              "ai video clipper prompt",
+              "ai video clipper unlimited",
+              "free ai video clipper generator",
+              "jupiter ai video clipper",
+              "what is the best ai video clipper",
+              "ai video clipper lora",
+              "free unlimited ai video clipper",
+              "ai video clipper free reddit",
+              "free ai video clipper reddit",
+              "video to ai video clipper",
+              "ai buat video clipper",
+              "ai yt video clipper",
+              "crayo ai video clipper",
+              "opusclip ai video clipper",
+              "vmaker ai video clipper",
+              "ai bikin video clipper",
+              "ai edit video clipper",
+              "clipfly ai video clipper free",
+              "clipped ai video clipper",
+              "reelify ai video clipper",
+              "ai twitch video clipper",
+              "clipfly ai video clipper",
+              "pocketwebtools ai video clipper",
+              "restream ai video clipper",
+              "ai for video clipper",
+              "ai gaming video clipper",
+              "ai potong video clipper",
+              "reclip ai video clipper",
+              "videotto ai video clipper",
+              "ai pembuat video clipper",
+              "cheapest ai video clipper",
+              "completely free ai video clipper"
             ]
           },
           {
@@ -267,6 +488,66 @@
             ]
           },
           {
+            "phrase": "ai video cutter and editor",
+            "score": 22,
+            "autocomplete_hits": 2,
+            "best_position": 1,
+            "competitors_covering": 3,
+            "we_cover_it": false,
+            "seen_from": [
+              "ai video clipper vs",
+              "ai video clipper a"
+            ],
+            "variants": [
+              "ai video cutter for tiktok",
+              "ai video cutter editor",
+              "ai video clip cutter",
+              "ai video cutter for reels",
+              "ai video cutter tool",
+              "ai video editor/trimmer",
+              "ai video editor free",
+              "ai video highlight cutter",
+              "ai video editor free online",
+              "ai video cutter pro",
+              "ai video editor free no sign up",
+              "ai video cutter online",
+              "ai video cutter reddit",
+              "ai video auto cutter",
+              "best ai video cutter",
+              "ai video cutter github",
+              "best free ai video cutter",
+              "ai video cutter app",
+              "ai video cutter free"
+            ]
+          },
+          {
+            "phrase": "auto reframe video online free",
+            "score": 22,
+            "autocomplete_hits": 3,
+            "best_position": 0,
+            "competitors_covering": 2,
+            "we_cover_it": false,
+            "seen_from": [
+              "auto reframe video",
+              "auto reframe video free",
+              "auto reframe video online"
+            ],
+            "variants": [
+              "auto reframe video free",
+              "auto reframe video online",
+              "auto reframe video",
+              "ai auto reframe video free",
+              "auto crop video online",
+              "auto resize video online",
+              "auto reframe video editor",
+              "auto reframe video ai",
+              "auto crop video",
+              "auto crop video ai",
+              "auto reframe video app",
+              "auto reframe video capcut"
+            ]
+          },
+          {
             "phrase": "ai long form video clipper",
             "score": 19,
             "autocomplete_hits": 2,
@@ -280,43 +561,32 @@
             "variants": []
           },
           {
-            "phrase": "ai video clip cutter",
-            "score": 18,
-            "autocomplete_hits": 2,
-            "best_position": 0,
-            "competitors_covering": 2,
+            "phrase": "can i add text to video in youtube editor",
+            "score": 19,
+            "autocomplete_hits": 1,
+            "best_position": 2,
+            "competitors_covering": 3,
             "we_cover_it": false,
             "seen_from": [
-              "ai video clipper c"
+              "can i add captions to video"
             ],
             "variants": [
-              "ai video clip api",
-              "ai video clip app",
-              "ai video cutter for reels",
-              "ai video cutter tool",
-              "ai video highlight cutter",
-              "ai video cutter online",
-              "ai video cutter reddit",
-              "best ai video cutter",
-              "ai video cutter github",
-              "best free ai video cutter",
-              "ai video cutter app",
-              "ai video cutter free"
+              "can i add text to video on iphone",
+              "add text to video software",
+              "add text to video without watermark",
+              "can i add text to video in imovie",
+              "how do i add text to video on iphone",
+              "how do i add text to video in premiere pro",
+              "add text to video without watermark free",
+              "how do i add text to video in davinci resolve",
+              "add text to video editor",
+              "how do i add text to video on capcut",
+              "add text to video free software for pc",
+              "add text to video online free no watermark",
+              "best app add text to video",
+              "how do i add text to video in imovie",
+              "add subtitles to video editor"
             ]
-          },
-          {
-            "phrase": "ai video clipper from youtube",
-            "score": 18,
-            "autocomplete_hits": 3,
-            "best_position": 4,
-            "competitors_covering": 2,
-            "we_cover_it": false,
-            "seen_from": [
-              "ai video clipper",
-              "ai video clipper for",
-              "ai video clipper f"
-            ],
-            "variants": []
           },
           {
             "phrase": "what apps add captions to videos",
@@ -332,7 +602,22 @@
               "how to add captions to videos on iphone",
               "what app can add captions to videos",
               "how to add captions to videos on tiktok",
+              "can capcut add captions to videos",
               "how to add captions to videos on facebook"
+            ]
+          },
+          {
+            "phrase": "ai video clip api",
+            "score": 17,
+            "autocomplete_hits": 1,
+            "best_position": 4,
+            "competitors_covering": 3,
+            "we_cover_it": false,
+            "seen_from": [
+              "ai video clipper a"
+            ],
+            "variants": [
+              "ai video clip app"
             ]
           },
           {
@@ -354,6 +639,21 @@
             ]
           },
           {
+            "phrase": "how to auto resize video in premiere pro",
+            "score": 15,
+            "autocomplete_hits": 2,
+            "best_position": 0,
+            "competitors_covering": 1,
+            "we_cover_it": false,
+            "seen_from": [
+              "how to auto reframe video"
+            ],
+            "variants": [
+              "how to use auto reframe in premiere pro",
+              "ai video cutter premiere pro"
+            ]
+          },
+          {
             "phrase": "ai video clipper & lora captioner",
             "score": 14,
             "autocomplete_hits": 2,
@@ -365,96 +665,11 @@
               "ai video clipper l"
             ],
             "variants": []
-          },
-          {
-            "phrase": "add subtitles to video and translate",
-            "score": 12,
-            "autocomplete_hits": 1,
-            "best_position": 0,
-            "competitors_covering": 0,
-            "we_cover_it": false,
-            "seen_from": [
-              "add captions to video vs"
-            ],
-            "variants": [
-              "add subtitles to video and translate free",
-              "add subtitles to video software",
-              "add subtitles to video without watermark",
-              "add subtitles to video software free",
-              "add subtitles to video without watermark free",
-              "add subtitles to video without watermark online free",
-              "add subtitles to video for free without watermark",
-              "add subtitles to video online free without watermark",
-              "add subtitles to video no sign up"
-            ]
-          },
-          {
-            "phrase": "auto crop video for tiktok",
-            "score": 12,
-            "autocomplete_hits": 1,
-            "best_position": 0,
-            "competitors_covering": 0,
-            "we_cover_it": false,
-            "seen_from": [
-              "auto reframe video for"
-            ],
-            "variants": []
-          },
-          {
-            "phrase": "ai video trimmer online free",
-            "score": 11,
-            "autocomplete_hits": 2,
-            "best_position": 3,
-            "competitors_covering": 0,
-            "we_cover_it": false,
-            "seen_from": [
-              "ai video clipper online",
-              "ai video clipper o"
-            ],
-            "variants": [
-              "ai video trimmer online"
-            ]
-          },
-          {
-            "phrase": "what is add closed caption to your video",
-            "score": 11,
-            "autocomplete_hits": 1,
-            "best_position": 1,
-            "competitors_covering": 0,
-            "we_cover_it": false,
-            "seen_from": [
-              "what is add captions to video"
-            ],
-            "variants": []
-          },
-          {
-            "phrase": "how to make a long video from short clips",
-            "score": 10,
-            "autocomplete_hits": 1,
-            "best_position": 8,
-            "competitors_covering": 2,
-            "we_cover_it": false,
-            "seen_from": [
-              "turn long videos into shorts h"
-            ],
-            "variants": []
-          },
-          {
-            "phrase": "how to make short videos into one long one",
-            "score": 10,
-            "autocomplete_hits": 1,
-            "best_position": 5,
-            "competitors_covering": 1,
-            "we_cover_it": false,
-            "seen_from": [
-              "turn long videos into shorts o"
-            ],
-            "variants": []
           }
         ],
-        "phrases_clustered_into": 26,
-        "clusters_not_shown": 11,
-        "already_covered": 248
+        "phrases_clustered_into": 33,
+        "clusters_not_shown": 18,
+        "already_covered": 0
       }
     },
     {
@@ -464,52 +679,57 @@
       "failed_agents": [],
       "keywords": {
         "date_range": {
-          "start": "2026-11-12",
-          "end": "2026-12-10"
+          "start": "2026-11-13",
+          "end": "2026-12-11"
         },
         "total_query_page_rows": 5,
         "striking_distance": [],
         "cannibalization": []
       },
       "indexing": {
-        "total_urls_checked": 132,
+        "total_urls_checked": 133,
         "indexed": 7,
         "never_crawled": [
+          "https://aisofttechsolution.com/demos/family-dental-classic",
           "https://aisofttechsolution.com/source",
-          "https://aisofttechsolution.com/guides/amazon-return-rule",
           "https://aisofttechsolution.com/guides/gpt-63-astra-approval-gate",
           "https://aisofttechsolution.com/guides/sevenrooms-auto-renewal-trap",
-          "https://aisofttechsolution.com/guides/tiktok-shop-outreach-seller-guide",
-          "https://aisofttechsolution.com/guides/tikfulfill-build-guide",
+          "https://aisofttechsolution.com/guides/show-once-automation-repetitive-tasks",
+          "https://aisofttechsolution.com/guides/competitor-price-watch",
+          "https://aisofttechsolution.com/guides/morning-briefing-agent",
+          "https://aisofttechsolution.com/guides/claimback",
+          "https://aisofttechsolution.com/guides/client-website-prompt-pack",
+          "https://aisofttechsolution.com/demos/bizbot",
+          "https://aisofttechsolution.com/demos/supportai",
+          "https://aisofttechsolution.com/demos/shopconsole",
           "https://aisofttechsolution.com/demos/profitlens",
-          "https://aisofttechsolution.com/demos/feechaser",
-          "https://aisofttechsolution.com/demos/classflow",
-          "https://aisofttechsolution.com/demos/leasemind",
-          "https://aisofttechsolution.com/demos/marketpilot",
+          "https://aisofttechsolution.com/demos/viewbook",
+          "https://aisofttechsolution.com/demos/jobtrack",
+          "https://aisofttechsolution.com/demos/proposalgen",
+          "https://aisofttechsolution.com/demos/hirepipe",
+          "https://aisofttechsolution.com/demos/shopagent",
+          "https://aisofttechsolution.com/demos/voicefront",
+          "https://aisofttechsolution.com/demos/dotdesk",
+          "https://aisofttechsolution.com/demos/flowdesk",
+          "https://aisofttechsolution.com/demos/showonce",
+          "https://aisofttechsolution.com/demos/giftpilot",
+          "https://aisofttechsolution.com/demos/shopsense",
+          "https://aisofttechsolution.com/demos/marketcrew",
           "https://aisofttechsolution.com/demos/callagent",
           "https://aisofttechsolution.com/demos/fallbackdesk",
+          "https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14",
           "https://aisofttechsolution.com/blog/ai-agents-get-their-own-phone-number",
-          "https://aisofttechsolution.com/blog/your-customers-ai-can-now-pay-you",
-          "https://aisofttechsolution.com/blog/ai-agent-answers-your-google-reviews",
-          "https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers",
-          "https://aisofttechsolution.com/blog/ai-agents-hacked-100-websites",
-          "https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls",
-          "https://aisofttechsolution.com/blog/candidate-ghosting-recruiters",
-          "https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos",
-          "https://aisofttechsolution.com/blog/real-estate-viewing-no-shows",
-          "https://aisofttechsolution.com/blog/slow-proposals-lose-clients",
-          "https://aisofttechsolution.com/blog/salon-empty-chair",
-          "https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty",
-          "https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook",
-          "https://aisofttechsolution.com/blog/blogai-automation-ecommerce-repetitive-tasks"
+          "https://aisofttechsolution.com/blog/wordpress-ai-design-agent-miles",
+          "https://aisofttechsolution.com/blog/show-once-automation-repetitive-tasks",
+          "https://aisofttechsolution.com/blog/ai-agent-reactivates-dormant-customers",
+          "https://aisofttechsolution.com/blog/google-profile-answers-customers-for-you",
+          "https://aisofttechsolution.com/blog/coworking-space-booking-chaos",
+          "https://aisofttechsolution.com/blog/pharmacy-refill-reminders",
+          "https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook"
         ],
         "crawled_not_indexed": [
           {
             "url": "https://aisofttechsolution.com/demos/family-dental",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/family-dental-classic",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -521,19 +741,15 @@
             "reason": "Crawled - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/guides/amazon-return-rule",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/guides/ecommerce-ai-tools",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/guides/account-health",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/guides/show-once-automation-repetitive-tasks",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/guides/competitor-price-watch",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -545,19 +761,11 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/guides/morning-briefing-agent",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/guides/claimback",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/guides/sellerradar-part-1",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/guides/client-website-prompt-pack",
+            "url": "https://aisofttechsolution.com/guides/tiktok-shop-outreach-seller-guide",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -566,6 +774,10 @@
           },
           {
             "url": "https://aisofttechsolution.com/guides/build-your-own-ai-seller-copilot",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/guides/tikfulfill-build-guide",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -585,15 +797,7 @@
             "reason": "Crawled - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/bizbot",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/demos/foodbot",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/supportai",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -602,10 +806,6 @@
           },
           {
             "url": "https://aisofttechsolution.com/demos/tikfulfill",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/shopconsole",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -629,11 +829,15 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/rentguard",
+            "url": "https://aisofttechsolution.com/demos/feechaser",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/viewbook",
+            "url": "https://aisofttechsolution.com/demos/classflow",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/rentguard",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -641,7 +845,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/jobtrack",
+            "url": "https://aisofttechsolution.com/demos/leasemind",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -653,15 +857,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/proposalgen",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/demos/invoicechaser",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/hirepipe",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -669,19 +865,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/shopagent",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/voicefront",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/demos/profilebot",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/dotdesk",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -693,19 +877,11 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/flowdesk",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/demos/winback",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/demos/reviewdesk",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/showonce",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -733,23 +909,11 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/giftpilot",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/shopsense",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/marketcrew",
+            "url": "https://aisofttechsolution.com/demos/marketpilot",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/demos/designdesk",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/blog/wordpress-ai-design-agent-miles",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -781,6 +945,10 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/your-customers-ai-can-now-pay-you",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/voice-agent-after-call-work",
             "reason": "Discovered - currently not indexed"
           },
@@ -789,11 +957,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/show-once-automation-repetitive-tasks",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/blog/ai-agent-reactivates-dormant-customers",
+            "url": "https://aisofttechsolution.com/blog/ai-agent-answers-your-google-reviews",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -801,11 +965,19 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/ai-agents-hacked-100-websites",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/always-on-ai-agent-overnight-tasks",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/google-profile-answers-customers-for-you",
+            "url": "https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -817,19 +989,19 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/coworking-space-booking-chaos",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/blog/auto-workshop-service-reminders",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/pharmacy-refill-reminders",
+            "url": "https://aisofttechsolution.com/blog/candidate-ghosting-recruiters",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/blog/wedding-hall-double-booking",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -842,6 +1014,10 @@
           },
           {
             "url": "https://aisofttechsolution.com/blog/school-fee-defaulters-reminders",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/real-estate-viewing-no-shows",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -861,6 +1037,10 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/slow-proposals-lose-clients",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/clinic-patient-token-queues",
             "reason": "Discovered - currently not indexed"
           },
@@ -877,6 +1057,10 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/salon-empty-chair",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/wismo-most-expensive-sentence",
             "reason": "Discovered - currently not indexed"
           },
@@ -885,11 +1069,19 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/whatsapp-ai-restaurant-ordering",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/blogai-automation-ecommerce-repetitive-tasks",
             "reason": "Discovered - currently not indexed"
           },
           {
