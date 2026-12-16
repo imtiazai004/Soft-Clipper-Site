@@ -4236,5 +4236,39 @@
     "topic_ideas": 15,
     "pages_citable": 41,
     "pages_checked_geo": 51
+  },
+  {
+    "date": "2026-12-16",
+    "site": "aisofttechsolution.com",
+    "query_rows": 6,
+    "striking_distance": 0,
+    "impressions": 0,
+    "clicks": 0,
+    "urls_checked": 133,
+    "never_crawled": 58,
+    "crawled_not_indexed": 68,
+    "blockers": 0,
+    "faqs_total": 0,
+    "faqs_ready": 0,
+    "topic_ideas": 0,
+    "pages_citable": 0,
+    "pages_checked_geo": 58
+  },
+  {
+    "date": "2026-12-16",
+    "site": "softclipper.pro",
+    "query_rows": 51,
+    "striking_distance": 6,
+    "impressions": 217,
+    "clicks": 6,
+    "urls_checked": 50,
+    "never_crawled": 4,
+    "crawled_not_indexed": 1,
+    "blockers": 0,
+    "faqs_total": 141,
+    "faqs_ready": 141,
+    "topic_ideas": 15,
+    "pages_citable": 41,
+    "pages_checked_geo": 51
   }
 ]
