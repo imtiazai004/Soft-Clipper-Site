@@ -129,25 +129,25 @@ _These are evidence, not instructions. Drafting only runs when a human picks one
 
 ### Topic ideas (cold start)
 
-_365 phrases from 150 autocomplete queries; competitor pages read: www.opus.pro (1304), klap.app (104), vizard.ai (294), www.submagic.co (371), 2short.ai (0). 260 of them we already cover; the rest cluster into 26 distinct topics (near-duplicate phrasings are folded into one row, because they are one post, not several); the 11 lowest-scoring are not listed._
+_366 phrases from 150 autocomplete queries; competitor pages read: www.opus.pro (1304), klap.app (104), vizard.ai (294), www.submagic.co (371), 2short.ai (0). 261 of them we already cover; the rest cluster into 25 distinct topics (near-duplicate phrasings are folded into one row, because they are one post, not several); the 10 lowest-scoring are not listed._
 
 | Score | Suggested by | Best pos | Competitors | Variants | Topic |
 |---:|---:|---:|---:|---:|---|
 | 32 | 7 | 1 | 3 | 1 | how to cut long video to short |
 | 26 | 2 | 0 | 4 | 11 | ai video cutting software |
-| 21 | 2 | 0 | 3 | 11 | ai video clip cutter |
+| 21 | 2 | 0 | 3 | 12 | ai video clip cutter |
 | 21 | 1 | 3 | 4 | 2 | how to make a shorts video |
 | 19 | 2 | 4 | 3 | 0 | ai long form video clipper |
 | 19 | 2 | 1 | 2 | 5 | convert long video to shorts online free |
 | 18 | 1 | 0 | 2 | 5 | what apps add captions to videos |
-| 14 | 1 | 4 | 2 | 0 | ai video clipper from youtube |
+| 15 | 1 | 3 | 2 | 0 | ai video clipper from youtube |
 | 13 | 2 | 1 | 0 | 0 | ai video clipper & lora captioner |
-| 12 | 1 | 0 | 0 | 10 | add subtitles to video and translate |
+| 12 | 1 | 0 | 0 | 9 | add subtitles to video and translate |
 | 12 | 1 | 0 | 0 | 0 | ai video clipper hugging face |
 | 12 | 3 | 4 | 0 | 0 | vip tool hub ai video clipper |
 | 11 | 2 | 3 | 0 | 1 | ai video trimmer online free |
+| 11 | 2 | 3 | 0 | 0 | hugo gen ai video clipper |
 | 10 | 1 | 8 | 2 | 0 | how to make a long video from short clips |
-| 9 | 1 | 3 | 0 | 1 | ai video cutting glass fruit |
 
 _**Score is not search volume.** No free source publishes volume, and this project has no paid keyword API, so nothing is invented. The score is: how many different prefixes Google completed into this phrase (×2), how high it ranked in those suggestions, and how many competitors have committed a page to it (×3). Treat it as evidence worth a human's judgement, not as a forecast._
 
@@ -166,112 +166,118 @@ No queries are being split across more than one page.
 
 ### Indexing health
 
-108 URLs checked from the sitemap.
+114 URLs checked from the sitemap.
 
-**Never crawled by Google yet: 41**
+**Never crawled by Google yet: 51**
 _These need a "Request indexing" click in Search Console._
 
 - https://aisofttechsolution.com/work/greater-heights-hair
 - https://aisofttechsolution.com/work/family-dental
 - https://aisofttechsolution.com/work/district-nerve-center
+- https://aisofttechsolution.com/work/sellops
+- https://aisofttechsolution.com/work/smartedu
+- https://aisofttechsolution.com/about
+- https://aisofttechsolution.com/services/ai-assistants
+- https://aisofttechsolution.com/services/automation
+- https://aisofttechsolution.com/services/ecommerce
+- https://aisofttechsolution.com/services/custom-apps
+- https://aisofttechsolution.com/services/websites
 - https://aisofttechsolution.com/industries
 - https://aisofttechsolution.com/industries/hvac
+- https://aisofttechsolution.com/industries/home-services
+- https://aisofttechsolution.com/industries/online-stores
+- https://aisofttechsolution.com/industries/salons
+- https://aisofttechsolution.com/industries/clinics
 - https://aisofttechsolution.com/demos/greater-heights/
 - https://aisofttechsolution.com/demos/family-dental/
 - https://aisofttechsolution.com/demos/family-dental-classic/
 - https://aisofttechsolution.com/demos/sinma-3d/
-- https://aisofttechsolution.com/guides/fee-stack-calculator
-- https://aisofttechsolution.com/guides/morning-briefing-agent
 - https://aisofttechsolution.com/guides/claimback
-- https://aisofttechsolution.com/guides/tikfulfill-build-guide
-- https://aisofttechsolution.com/demos/bizbot
-- https://aisofttechsolution.com/demos/foodbot
-- https://aisofttechsolution.com/demos/profitlens
-- https://aisofttechsolution.com/demos/salonbook
-- https://aisofttechsolution.com/demos/rentguard
+- https://aisofttechsolution.com/guides/sellerradar-part-1
+- https://aisofttechsolution.com/compare/agency-vs-freelancer
+- https://aisofttechsolution.com/demos/khatabook
+- https://aisofttechsolution.com/demos/expiryguard
+- https://aisofttechsolution.com/demos/scriptrefill
+- https://aisofttechsolution.com/demos/feechaser
+- https://aisofttechsolution.com/demos/viewbook
 - https://aisofttechsolution.com/demos/hallbook
-- https://aisofttechsolution.com/demos/leadcrm
-- https://aisofttechsolution.com/demos/invoicechaser
-- https://aisofttechsolution.com/demos/hirepipe
-- https://aisofttechsolution.com/demos/memocare
-- https://aisofttechsolution.com/demos/winback
 - https://aisofttechsolution.com/demos/reviewdesk
-- https://aisofttechsolution.com/demos/textpilot
+- https://aisofttechsolution.com/demos/aftercall
 - https://aisofttechsolution.com/demos/callagent
 - https://aisofttechsolution.com/demos/hvacdesk
 - https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14
 - https://aisofttechsolution.com/blog/ai-agents-get-their-own-phone-number
-- https://aisofttechsolution.com/blog/ask-your-shop-anything-ai-agent
-- https://aisofttechsolution.com/blog/ai-agents-live-in-text-messages
 - https://aisofttechsolution.com/blog/ai-agent-answers-your-google-reviews
-- https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers
 - https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls
 - https://aisofttechsolution.com/blog/coworking-space-booking-chaos
 - https://aisofttechsolution.com/blog/auto-workshop-service-reminders
-- https://aisofttechsolution.com/blog/school-fee-defaulters-reminders
-- https://aisofttechsolution.com/blog/expired-stock-customer-complaints
-- https://aisofttechsolution.com/blog/unconfirmed-cod-orders
+- https://aisofttechsolution.com/blog/pharmacy-refill-reminders
+- https://aisofttechsolution.com/blog/wedding-hall-double-booking
+- https://aisofttechsolution.com/blog/gym-membership-churn-early-warning
+- https://aisofttechsolution.com/blog/multiple-tiktok-shops-one-dashboard
+- https://aisofttechsolution.com/blog/shopkeeper-real-profit
+- https://aisofttechsolution.com/blog/slow-proposals-lose-clients
+- https://aisofttechsolution.com/blog/wismo-most-expensive-sentence
+- https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty
+- https://aisofttechsolution.com/blog/whatsapp-ai-restaurant-ordering
 - https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook
+- https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips
 
-**Crawled but not indexed: 57** (worth investigating)
+**Crawled but not indexed: 53** (worth investigating)
 
-- https://aisofttechsolution.com/about — Discovered - currently not indexed
 - https://aisofttechsolution.com/faq — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/ai-assistants — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/automation — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/ecommerce — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/custom-apps — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/websites — Discovered - currently not indexed
 - https://aisofttechsolution.com/services/government-systems — Discovered - currently not indexed
 - https://aisofttechsolution.com/profitscout — Crawled - currently not indexed
 - https://aisofttechsolution.com/guides/amazon-return-rule — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/account-health — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/competitor-price-watch — Discovered - currently not indexed
-- https://aisofttechsolution.com/guides/sellerradar-part-1 — Discovered - currently not indexed
+- https://aisofttechsolution.com/guides/fee-stack-calculator — Discovered - currently not indexed
+- https://aisofttechsolution.com/guides/morning-briefing-agent — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/tiktok-shop-outreach-seller-guide — Discovered - currently not indexed
-- https://aisofttechsolution.com/compare/agency-vs-freelancer — Discovered - currently not indexed
+- https://aisofttechsolution.com/guides/tikfulfill-build-guide — Discovered - currently not indexed
 - https://aisofttechsolution.com/terms — Crawled - currently not indexed
 - https://aisofttechsolution.com/profitscout-privacy — Crawled - currently not indexed
+- https://aisofttechsolution.com/demos/bizbot — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/foodbot — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/supportai — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/codconfirm — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/tikfulfill — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/shopconsole — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/khatabook — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/expiryguard — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/profitlens — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/salonbook — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/clinictoken — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/scriptrefill — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/feechaser — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/classflow — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/viewbook — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/rentguard — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/leasemind — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/jobtrack — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/carcare — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/leadcrm — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/proposalgen — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/invoicechaser — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/hirepipe — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/voicefront — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/profilebot — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/aftercall — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/memocare — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/winback — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/textpilot — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/shopsense — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/fallbackdesk — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ask-your-shop-anything-ai-agent — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ai-agents-live-in-text-messages — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/voice-agent-after-call-work — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/ai-agent-reactivates-dormant-customers — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/google-profile-answers-customers-for-you — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/candidate-ghosting-recruiters — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/pharmacy-refill-reminders — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/wedding-hall-double-booking — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/gym-membership-churn-early-warning — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/confirm-cod-orders-whatsapp-pakistan — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/school-fee-defaulters-reminders — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/real-estate-viewing-no-shows — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/late-rent-reminders-property-managers — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/multiple-tiktok-shops-one-dashboard — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/shopkeeper-real-profit — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/slow-proposals-lose-clients — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/expired-stock-customer-complaints — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/cold-leads-buried-money — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/freelancer-invoice-chasing — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/wismo-most-expensive-sentence — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/whatsapp-ai-restaurant-ordering — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/unconfirmed-cod-orders — Discovered - currently not indexed
 
 **Technical blockers (noindex / robots.txt disallow): 0**
 _None._
@@ -286,13 +292,13 @@ Every answer checked is in good shape.
 
 No retrieval crawler is blocked by robots.txt.
 
-`/llms.txt` present (44815 bytes, with a facts block, 1 links).
+`/llms.txt` present (55431 bytes, with a facts block, 1 links).
 Every link in it still resolves.
 
 
-**Citability:** 30 of 60 pages open with a declared answer block an engine can lift (0 noindex pages skipped).
+**Citability:** 36 of 60 pages open with a declared answer block an engine can lift (0 noindex pages skipped).
 
-30 pages open with an intro rather than a declared answer. Not a fault — but the ones that answer a real question are worth giving an answer block:
+24 pages open with an intro rather than a declared answer. Not a fault — but the ones that answer a real question are worth giving an answer block:
 
 - https://aisofttechsolution.com/demos/greater-heights/
 - https://aisofttechsolution.com/demos/family-dental/
@@ -309,7 +315,7 @@ Every link in it still resolves.
 - https://aisofttechsolution.com/demos/khatabook
 - https://aisofttechsolution.com/demos/profitlens
 - https://aisofttechsolution.com/demos/expiryguard
-- ...and 15 more
+- ...and 9 more
 
 _Not measured: whether ChatGPT or Perplexity actually cite the site. That needs paid API access to those engines, so no number is invented here._
 
