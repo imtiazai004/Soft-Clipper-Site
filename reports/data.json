@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29",
-  "generated_at": "2026-12-29 22:17 UTC",
+  "generated": "2026-12-30",
+  "generated_at": "2026-12-30 11:44 UTC",
   "sites": [
     {
       "name": "softclipper.pro",
@@ -9,18 +9,18 @@
       "failed_agents": [],
       "keywords": {
         "date_range": {
-          "start": "2026-11-28",
-          "end": "2026-12-26"
+          "start": "2026-11-29",
+          "end": "2026-12-27"
         },
-        "total_query_page_rows": 93,
+        "total_query_page_rows": 96,
         "striking_distance": [
           {
             "query": "soft clipper",
             "page": "https://softclipper.pro/",
             "position": 9.1,
             "clicks": 4,
-            "impressions": 196,
-            "ctr": 2.04
+            "impressions": 193,
+            "ctr": 2.07
           },
           {
             "query": "soft clipper",
@@ -151,14 +151,6 @@
             "ctr": 0
           },
           {
-            "query": "soft capper plugin",
-            "page": "https://softclipper.pro/download/",
-            "position": 17,
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0
-          },
-          {
             "query": "what does soft clipper do",
             "page": "https://softclipper.pro/blog/soft-clipping-in-audio-production-how-it-works-and-why-producers-use-it/",
             "position": 17,
@@ -178,7 +170,7 @@
               "https://softclipper.pro/download/",
               "https://softclipper.pro/help/install/"
             ],
-            "impressions": 236
+            "impressions": 233
           },
           {
             "query": "soft clipping",
@@ -194,7 +186,23 @@
               "https://softclipper.pro/use-cases/coaches/",
               "https://softclipper.pro/use-cases/podcasters/"
             ],
-            "impressions": 26
+            "impressions": 28
+          },
+          {
+            "query": "soft clip",
+            "pages": [
+              "https://softclipper.pro/",
+              "https://softclipper.pro/blog/",
+              "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/",
+              "https://softclipper.pro/compare/",
+              "https://softclipper.pro/compare/klap-alternative/",
+              "https://softclipper.pro/download/",
+              "https://softclipper.pro/help/install/",
+              "https://softclipper.pro/use-cases/coaches/",
+              "https://softclipper.pro/use-cases/podcasters/",
+              "https://softclipper.pro/use-cases/youtubers/"
+            ],
+            "impressions": 22
           },
           {
             "query": "soft capper",
@@ -204,22 +212,7 @@
               "https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/",
               "https://softclipper.pro/download/"
             ],
-            "impressions": 20
-          },
-          {
-            "query": "soft clip",
-            "pages": [
-              "https://softclipper.pro/",
-              "https://softclipper.pro/blog/",
-              "https://softclipper.pro/compare/",
-              "https://softclipper.pro/compare/klap-alternative/",
-              "https://softclipper.pro/download/",
-              "https://softclipper.pro/help/install/",
-              "https://softclipper.pro/use-cases/coaches/",
-              "https://softclipper.pro/use-cases/podcasters/",
-              "https://softclipper.pro/use-cases/youtubers/"
-            ],
-            "impressions": 17
+            "impressions": 18
           },
           {
             "query": "soft clip pro",
@@ -345,21 +338,22 @@
         "topics": [
           {
             "query": "alternative clipper",
-            "impressions": 29,
+            "impressions": 31,
             "clicks": 0,
-            "best_position": 77.5,
+            "best_position": 77.6,
             "currently_shown_pages": [
               "https://softclipper.pro/compare/klap-alternative/"
             ]
           },
           {
             "query": "soft clip",
-            "impressions": 17,
+            "impressions": 22,
             "clicks": 0,
-            "best_position": 35.8,
+            "best_position": 41.2,
             "currently_shown_pages": [
               "https://softclipper.pro/",
               "https://softclipper.pro/blog/",
+              "https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/",
               "https://softclipper.pro/compare/",
               "https://softclipper.pro/compare/klap-alternative/",
               "https://softclipper.pro/download/",
@@ -385,7 +379,7 @@
         "competitors_read": {
           "https://www.opus.pro": 1304,
           "https://klap.app": 104,
-          "https://vizard.ai": 294,
+          "https://vizard.ai": 88,
           "https://www.submagic.co": 373,
           "https://2short.ai": 0
         },
@@ -410,31 +404,6 @@
             ]
           },
           {
-            "phrase": "ai video cutting software",
-            "score": 26,
-            "autocomplete_hits": 2,
-            "best_position": 0,
-            "competitors_covering": 4,
-            "we_cover_it": false,
-            "seen_from": [
-              "ai video clipper software",
-              "ai video clipper s"
-            ],
-            "variants": [
-              "ai video clip software",
-              "ai video cutting and editing",
-              "ai video cutting editing",
-              "free video repair software",
-              "ai video clip cutting",
-              "ai video cake cutting",
-              "ai cutting video prompt",
-              "ai video cutting sandwich",
-              "ai video of cutting things",
-              "ai video cutting program",
-              "ai video glass cutting"
-            ]
-          },
-          {
             "phrase": "how to make a shorts video",
             "score": 24,
             "autocomplete_hits": 2,
@@ -452,27 +421,28 @@
             ]
           },
           {
-            "phrase": "ai video clip cutter",
-            "score": 21,
+            "phrase": "ai video cutting software",
+            "score": 23,
             "autocomplete_hits": 2,
             "best_position": 0,
             "competitors_covering": 3,
             "we_cover_it": false,
             "seen_from": [
-              "ai video clipper c"
+              "ai video clipper software",
+              "ai video clipper s"
             ],
             "variants": [
-              "ai video clip app",
-              "ai video cutter for reels",
-              "ai video cutter tool",
-              "ai video cutter online",
-              "ai video highlight cutter",
-              "ai video cutter reddit",
-              "ai video cutter github",
-              "best ai video cutter",
-              "ai video cutter app",
-              "best free ai video cutter",
-              "ai video cutter free"
+              "ai video clip software",
+              "ai video cutting and editing",
+              "ai video cutting editing",
+              "free video repair software",
+              "ai video clip cutting",
+              "ai video cake cutting",
+              "ai cutting video prompt",
+              "ai video cutting sandwich",
+              "ai video of cutting things",
+              "ai video cutting program",
+              "ai video glass cutting"
             ]
           },
           {
@@ -502,9 +472,33 @@
             "variants": [
               "convert long video into youtube shorts",
               "convert long video to shorts capcut",
-              "convert long video into viral shorts",
               "convert video into shorts online free",
+              "convert long video into viral shorts",
               "convert full video into shorts free"
+            ]
+          },
+          {
+            "phrase": "ai video clip cutter",
+            "score": 18,
+            "autocomplete_hits": 2,
+            "best_position": 0,
+            "competitors_covering": 2,
+            "we_cover_it": false,
+            "seen_from": [
+              "ai video clipper c"
+            ],
+            "variants": [
+              "ai video cutter for reels",
+              "ai video clip app",
+              "ai video cutter online",
+              "ai video cutter tool",
+              "ai video highlight cutter",
+              "ai video cutter reddit",
+              "ai video cutter github",
+              "best ai video cutter",
+              "ai video cutter app",
+              "best free ai video cutter",
+              "ai video cutter free"
             ]
           },
           {
@@ -521,8 +515,7 @@
               "what app can add captions to videos",
               "how to add captions to videos on iphone",
               "how to add captions to videos on tiktok",
-              "how to add captions to videos on facebook",
-              "how to add captions to videos in camera roll"
+              "how to add captions to videos on facebook"
             ]
           },
           {
@@ -642,7 +635,7 @@
         ],
         "phrases_clustered_into": 24,
         "clusters_not_shown": 9,
-        "already_covered": 260
+        "already_covered": 261
       }
     },
     {
@@ -652,8 +645,8 @@
       "failed_agents": [],
       "keywords": {
         "date_range": {
-          "start": "2026-11-28",
-          "end": "2026-12-26"
+          "start": "2026-11-29",
+          "end": "2026-12-27"
         },
         "total_query_page_rows": 6,
         "striking_distance": [],
@@ -669,6 +662,7 @@
           "https://aisofttechsolution.com/work/sellops",
           "https://aisofttechsolution.com/work/smartedu",
           "https://aisofttechsolution.com/services/automation",
+          "https://aisofttechsolution.com/services/custom-apps",
           "https://aisofttechsolution.com/services/websites",
           "https://aisofttechsolution.com/industries",
           "https://aisofttechsolution.com/industries/hvac",
@@ -680,30 +674,26 @@
           "https://aisofttechsolution.com/demos/family-dental/",
           "https://aisofttechsolution.com/demos/family-dental-classic/",
           "https://aisofttechsolution.com/demos/sinma-3d/",
-          "https://aisofttechsolution.com/demos/supportai",
-          "https://aisofttechsolution.com/demos/salonbook",
-          "https://aisofttechsolution.com/demos/clinictoken",
-          "https://aisofttechsolution.com/demos/scriptrefill",
-          "https://aisofttechsolution.com/demos/classflow",
-          "https://aisofttechsolution.com/demos/leadcrm",
-          "https://aisofttechsolution.com/demos/proposalgen",
-          "https://aisofttechsolution.com/demos/invoicechaser",
+          "https://aisofttechsolution.com/guides/amazon-return-rule",
+          "https://aisofttechsolution.com/guides/morning-briefing-agent",
+          "https://aisofttechsolution.com/guides/sellerradar-part-1",
+          "https://aisofttechsolution.com/guides/tikfulfill-build-guide",
+          "https://aisofttechsolution.com/demos/profitlens",
+          "https://aisofttechsolution.com/demos/feechaser",
           "https://aisofttechsolution.com/demos/hirepipe",
-          "https://aisofttechsolution.com/demos/voicefront",
-          "https://aisofttechsolution.com/demos/textpilot",
+          "https://aisofttechsolution.com/demos/winback",
+          "https://aisofttechsolution.com/demos/reviewdesk",
+          "https://aisofttechsolution.com/demos/aftercall",
           "https://aisofttechsolution.com/demos/hvacdesk",
-          "https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14",
-          "https://aisofttechsolution.com/blog/ai-agents-live-in-text-messages",
-          "https://aisofttechsolution.com/blog/voice-agent-after-call-work",
-          "https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls",
+          "https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers",
           "https://aisofttechsolution.com/blog/coworking-space-booking-chaos",
-          "https://aisofttechsolution.com/blog/wedding-hall-double-booking",
-          "https://aisofttechsolution.com/blog/real-estate-viewing-no-shows",
-          "https://aisofttechsolution.com/blog/late-rent-reminders-property-managers",
+          "https://aisofttechsolution.com/blog/auto-workshop-service-reminders",
+          "https://aisofttechsolution.com/blog/pharmacy-refill-reminders",
+          "https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos",
+          "https://aisofttechsolution.com/blog/confirm-cod-orders-whatsapp-pakistan",
           "https://aisofttechsolution.com/blog/expired-stock-customer-complaints",
-          "https://aisofttechsolution.com/blog/shopkeeper-real-profit",
           "https://aisofttechsolution.com/blog/freelancer-invoice-chasing",
-          "https://aisofttechsolution.com/blog/wismo-most-expensive-sentence"
+          "https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips"
         ],
         "crawled_not_indexed": [
           {
@@ -723,20 +713,12 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/services/custom-apps",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/services/government-systems",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/profitscout",
             "reason": "Crawled - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/guides/amazon-return-rule",
-            "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/guides/account-health",
@@ -751,23 +733,11 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/guides/morning-briefing-agent",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/guides/claimback",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/guides/sellerradar-part-1",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/guides/tiktok-shop-outreach-seller-guide",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/guides/tikfulfill-build-guide",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -791,6 +761,10 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/demos/supportai",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/demos/codconfirm",
             "reason": "Discovered - currently not indexed"
           },
@@ -807,15 +781,23 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/profitlens",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/demos/expiryguard",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/feechaser",
+            "url": "https://aisofttechsolution.com/demos/salonbook",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/clinictoken",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/scriptrefill",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/classflow",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -843,6 +825,22 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/demos/leadcrm",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/proposalgen",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/invoicechaser",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/demos/voicefront",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/demos/profilebot",
             "reason": "Discovered - currently not indexed"
           },
@@ -851,15 +849,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/demos/winback",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/reviewdesk",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/demos/aftercall",
+            "url": "https://aisofttechsolution.com/demos/textpilot",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -875,11 +865,23 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/ai-agents-get-their-own-phone-number",
             "reason": "Discovered - currently not indexed"
           },
           {
             "url": "https://aisofttechsolution.com/blog/ask-your-shop-anything-ai-agent",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/ai-agents-live-in-text-messages",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/voice-agent-after-call-work",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -891,15 +893,11 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/blog/google-profile-answers-customers-for-you",
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/auto-workshop-service-reminders",
+            "url": "https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -907,11 +905,7 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/pharmacy-refill-reminders",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos",
+            "url": "https://aisofttechsolution.com/blog/wedding-hall-double-booking",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -919,15 +913,23 @@
             "reason": "Discovered - currently not indexed"
           },
           {
-            "url": "https://aisofttechsolution.com/blog/confirm-cod-orders-whatsapp-pakistan",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
             "url": "https://aisofttechsolution.com/blog/school-fee-defaulters-reminders",
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/real-estate-viewing-no-shows",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/late-rent-reminders-property-managers",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/multiple-tiktok-shops-one-dashboard",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
+            "url": "https://aisofttechsolution.com/blog/shopkeeper-real-profit",
             "reason": "Discovered - currently not indexed"
           },
           {
@@ -943,6 +945,10 @@
             "reason": "Discovered - currently not indexed"
           },
           {
+            "url": "https://aisofttechsolution.com/blog/wismo-most-expensive-sentence",
+            "reason": "Discovered - currently not indexed"
+          },
+          {
             "url": "https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty",
             "reason": "Discovered - currently not indexed"
           },
@@ -952,10 +958,6 @@
           },
           {
             "url": "https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook",
-            "reason": "Discovered - currently not indexed"
-          },
-          {
-            "url": "https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips",
             "reason": "Discovered - currently not indexed"
           }
         ],
