@@ -1,27 +1,27 @@
-# SEO report — 2027-01-01
+# SEO report — 2027-01-02
 
 ## softclipper.pro
 
 ### Striking-distance keywords (positions 8-20)
 
-_Window 2026-12-01 to 2026-12-29, 101 query/page rows in total._
+_Window 2026-12-02 to 2026-12-30, 101 query/page rows in total._
 
 | Position | Impressions | Clicks | Query | Page |
 |---:|---:|---:|---|---|
-| 9.1 | 180 | 4 | soft clipper | https://softclipper.pro/ |
-| 17.6 | 29 | 0 | soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
+| 8.9 | 178 | 3 | soft clipper | https://softclipper.pro/ |
+| 17 | 31 | 1 | soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
 | 10.2 | 8 | 0 | soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/ |
-| 8.8 | 4 | 0 | what does soft clipper do | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
+| 16.6 | 5 | 0 | what does soft clipper do | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
+| 18.2 | 4 | 0 | what does a soft clipper do | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
+| 8 | 3 | 0 | софт клипер | https://softclipper.pro/ |
 | 8.3 | 3 | 0 | what is selective clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
 | 8 | 2 | 0 | what is soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
-| 8.5 | 2 | 0 | софт клипер | https://softclipper.pro/ |
 | 9 | 2 | 0 | soft clipper on master | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
 | 8 | 1 | 0 | how to make podcast clips for instagram | https://softclipper.pro/blog/turn-a-podcast-into-short-video-clips/ |
 | 8 | 1 | 0 | soft capper | https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/ |
 | 8 | 1 | 0 | soft capper vst | https://softclipper.pro/ |
 | 9 | 1 | 0 | soft clipper logic pro | https://softclipper.pro/blog/soft-clipper-audio-processing-what-it-is-and-how-to-use-it/ |
 | 9 | 1 | 0 | what is soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-a-practical-guide-to-gentle-peak-control/ |
-| 10 | 1 | 0 | what is a soft clipper | https://softclipper.pro/blog/what-is-a-soft-clipper-how-it-works-in-audio-production-and-mastering/ |
 | 13 | 1 | 0 | soft clipper | https://softclipper.pro/blog/soft-clipper-audio-processing-what-it-is-and-how-to-use-it/ |
 | 16 | 1 | 0 | soft clipper vst | https://softclipper.pro/blog/soft-clipper-audio-processing-what-it-is-and-how-to-use-it/ |
 | 17 | 1 | 0 | what does soft clipper do | https://softclipper.pro/blog/soft-clipping-in-audio-production-how-it-works-and-why-producers-use-it/ |
@@ -140,14 +140,14 @@ _Not measured: whether ChatGPT or Perplexity actually cite the site. That needs 
 
 | Impressions | Best position | Query |
 |---:|---:|---|
-| 37 | 78.2 | alternative clipper |
+| 37 | 79.1 | alternative clipper |
 | 23 | 36 | soft clip |
 
 _These are evidence, not instructions. Drafting only runs when a human picks one, and a draft is never committed to the site automatically._
 
 ### Topic ideas (cold start)
 
-_362 phrases from 150 autocomplete queries; competitor pages read: www.opus.pro (1304), klap.app (104), vizard.ai (88), www.submagic.co (373), 2short.ai (0). 261 of them we already cover; the rest cluster into 24 distinct topics (near-duplicate phrasings are folded into one row, because they are one post, not several); the 9 lowest-scoring are not listed._
+_361 phrases from 150 autocomplete queries; competitor pages read: www.opus.pro (1304), klap.app (104), vizard.ai (88), www.submagic.co (373), 2short.ai (0). 260 of them we already cover; the rest cluster into 24 distinct topics (near-duplicate phrasings are folded into one row, because they are one post, not several); the 9 lowest-scoring are not listed._
 
 | Score | Suggested by | Best pos | Competitors | Variants | Topic |
 |---:|---:|---:|---:|---:|---|
@@ -173,7 +173,7 @@ _**Score is not search volume.** No free source publishes volume, and this proje
 
 ### Striking-distance keywords (positions 8-20)
 
-_Window 2026-12-01 to 2026-12-29, 5 query/page rows in total._
+_Window 2026-12-02 to 2026-12-30, 5 query/page rows in total._
 
 Nothing in range this run.
 
@@ -186,7 +186,7 @@ No queries are being split across more than one page.
 
 114 URLs checked from the sitemap.
 
-**Never crawled by Google yet: 41**
+**Never crawled by Google yet: 39**
 _These need a "Request indexing" click in Search Console._
 
 - https://aisofttechsolution.com/work/greater-heights-hair
@@ -194,8 +194,9 @@ _These need a "Request indexing" click in Search Console._
 - https://aisofttechsolution.com/work/district-nerve-center
 - https://aisofttechsolution.com/work/sellops
 - https://aisofttechsolution.com/work/smartedu
-- https://aisofttechsolution.com/services/ecommerce
+- https://aisofttechsolution.com/services/automation
 - https://aisofttechsolution.com/services/custom-apps
+- https://aisofttechsolution.com/services/government-systems
 - https://aisofttechsolution.com/industries
 - https://aisofttechsolution.com/industries/hvac
 - https://aisofttechsolution.com/industries/home-services
@@ -207,39 +208,36 @@ _These need a "Request indexing" click in Search Console._
 - https://aisofttechsolution.com/demos/family-dental-classic/
 - https://aisofttechsolution.com/demos/sinma-3d/
 - https://aisofttechsolution.com/guides/amazon-return-rule
-- https://aisofttechsolution.com/guides/account-health
-- https://aisofttechsolution.com/compare/agency-vs-freelancer
 - https://aisofttechsolution.com/demos/bizbot
+- https://aisofttechsolution.com/demos/foodbot
+- https://aisofttechsolution.com/demos/codconfirm
+- https://aisofttechsolution.com/demos/khatabook
+- https://aisofttechsolution.com/demos/expiryguard
 - https://aisofttechsolution.com/demos/clinictoken
-- https://aisofttechsolution.com/demos/scriptrefill
-- https://aisofttechsolution.com/demos/rentguard
+- https://aisofttechsolution.com/demos/viewbook
 - https://aisofttechsolution.com/demos/leasemind
-- https://aisofttechsolution.com/demos/leadcrm
+- https://aisofttechsolution.com/demos/carcare
 - https://aisofttechsolution.com/demos/proposalgen
 - https://aisofttechsolution.com/demos/profilebot
+- https://aisofttechsolution.com/demos/aftercall
+- https://aisofttechsolution.com/demos/shopsense
 - https://aisofttechsolution.com/demos/hvacdesk
+- https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14
 - https://aisofttechsolution.com/blog/ai-agents-get-their-own-phone-number
-- https://aisofttechsolution.com/blog/ai-agent-answers-your-google-reviews
-- https://aisofttechsolution.com/blog/ai-agent-reactivates-dormant-customers
-- https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls
-- https://aisofttechsolution.com/blog/coworking-space-booking-chaos
-- https://aisofttechsolution.com/blog/candidate-ghosting-recruiters
 - https://aisofttechsolution.com/blog/home-service-job-scheduling-chaos
-- https://aisofttechsolution.com/blog/gym-membership-churn-early-warning
-- https://aisofttechsolution.com/blog/school-fee-defaulters-reminders
-- https://aisofttechsolution.com/blog/freelancer-invoice-chasing
-- https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook
-- https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips
+- https://aisofttechsolution.com/blog/wismo-most-expensive-sentence
+- https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty
+- https://aisofttechsolution.com/blog/whatsapp-ai-restaurant-ordering
 
-**Crawled but not indexed: 64** (worth investigating)
+**Crawled but not indexed: 66** (worth investigating)
 
 - https://aisofttechsolution.com/about — Discovered - currently not indexed
 - https://aisofttechsolution.com/faq — Discovered - currently not indexed
 - https://aisofttechsolution.com/services/ai-assistants — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/automation — Discovered - currently not indexed
+- https://aisofttechsolution.com/services/ecommerce — Discovered - currently not indexed
 - https://aisofttechsolution.com/services/websites — Discovered - currently not indexed
-- https://aisofttechsolution.com/services/government-systems — Discovered - currently not indexed
 - https://aisofttechsolution.com/profitscout — Crawled - currently not indexed
+- https://aisofttechsolution.com/guides/account-health — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/competitor-price-watch — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/fee-stack-calculator — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/morning-briefing-agent — Discovered - currently not indexed
@@ -247,45 +245,47 @@ _These need a "Request indexing" click in Search Console._
 - https://aisofttechsolution.com/guides/sellerradar-part-1 — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/tiktok-shop-outreach-seller-guide — Discovered - currently not indexed
 - https://aisofttechsolution.com/guides/tikfulfill-build-guide — Discovered - currently not indexed
+- https://aisofttechsolution.com/compare/agency-vs-freelancer — Discovered - currently not indexed
 - https://aisofttechsolution.com/privacy — Crawled - currently not indexed
 - https://aisofttechsolution.com/terms — Crawled - currently not indexed
 - https://aisofttechsolution.com/profitscout-privacy — Crawled - currently not indexed
-- https://aisofttechsolution.com/demos/foodbot — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/supportai — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/codconfirm — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/tikfulfill — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/shopconsole — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/khatabook — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/profitlens — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/expiryguard — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/salonbook — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/scriptrefill — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/feechaser — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/classflow — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/viewbook — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/rentguard — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/hallbook — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/jobtrack — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/carcare — Discovered - currently not indexed
+- https://aisofttechsolution.com/demos/leadcrm — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/invoicechaser — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/hirepipe — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/voicefront — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/memocare — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/winback — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/reviewdesk — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/aftercall — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/textpilot — Discovered - currently not indexed
-- https://aisofttechsolution.com/demos/shopsense — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/callagent — Discovered - currently not indexed
 - https://aisofttechsolution.com/demos/fallbackdesk — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/whatsapp-evicts-ai-agents-december-14 — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/ask-your-shop-anything-ai-agent — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/ai-agents-live-in-text-messages — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/voice-agent-after-call-work — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ai-agent-answers-your-google-reviews — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ai-agent-reactivates-dormant-customers — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/ai-chatbot-remembers-your-customers — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/google-profile-answers-customers-for-you — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/ai-voice-receptionist-missed-calls — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/coworking-space-booking-chaos — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/auto-workshop-service-reminders — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/candidate-ghosting-recruiters — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/pharmacy-refill-reminders — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/wedding-hall-double-booking — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/gym-membership-churn-early-warning — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/confirm-cod-orders-whatsapp-pakistan — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/school-fee-defaulters-reminders — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/real-estate-viewing-no-shows — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/late-rent-reminders-property-managers — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/expired-stock-customer-complaints — Discovered - currently not indexed
@@ -293,10 +293,10 @@ _These need a "Request indexing" click in Search Console._
 - https://aisofttechsolution.com/blog/shopkeeper-real-profit — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/slow-proposals-lose-clients — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/cold-leads-buried-money — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/freelancer-invoice-chasing — Discovered - currently not indexed
 - https://aisofttechsolution.com/blog/unconfirmed-cod-orders — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/wismo-most-expensive-sentence — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/tiktok-shop-dispatch-penalty — Discovered - currently not indexed
-- https://aisofttechsolution.com/blog/whatsapp-ai-restaurant-ordering — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/digital-khata-udhaar-notebook — Discovered - currently not indexed
+- https://aisofttechsolution.com/blog/how-to-turn-long-videos-into-viral-tiktok-clips — Discovered - currently not indexed
 
 **Technical blockers (noindex / robots.txt disallow): 0**
 _None._
